@@ -1,0 +1,230 @@
+/* ==========================================================================
+   1. GLOBAL & HEADER STYLING
+   ========================================================================== */
+header[data-testid="stHeader"] {
+    background-color: #0B0E14 !important;
+}
+
+.stApp {
+    background-color: #0B0E14 !important;
+    color: #F8FAFC !important;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* ==========================================================================
+   1B. DEFAULT BUTTON STYLING (fixes invisible white-on-white buttons
+   in the main content area, e.g. Home page feature cards)
+   ========================================================================== */
+.stButton > button {
+    background: #6366F1 !important;
+    color: #FFFFFF !important;
+    border: 1px solid transparent !important;
+    border-radius: 8px !important;
+    font-weight: 600 !important;
+    width: 100% !important;
+    padding: 0.5rem 1rem !important;
+    transition: all 0.2s ease;
+}
+
+.stButton > button:hover {
+    background: #4F46E5 !important;
+    color: #FFFFFF !important;
+    box-shadow: 0 4px 12px rgba(99, 102, 241, 0.4) !important;
+}
+
+.stButton > button:focus:not(:active) {
+    color: #FFFFFF !important;
+    border: 1px solid #A855F7 !important;
+}
+
+.stButton > button p {
+    color: #FFFFFF !important;
+}
+
+/* ==========================================================================
+   2. SIDEBAR STYLING & UNIFORM BUTTONS
+   ========================================================================== */
+section[data-testid="stSidebar"] {
+    background-color: #0F141C !important;
+    border-right: 1px solid #1E293B !important;
+}
+
+/* Crisp, non-blurry logo rendering (transparent background blends into sidebar) */
+section[data-testid="stSidebar"] [data-testid="stImage"] img {
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+    max-width: 100% !important;
+    height: auto !important;
+}
+
+/* Force all sidebar buttons to be exact full width, centered, & uniform size */
+section[data-testid="stSidebar"] [data-testid="stVerticalBlock"] > div {
+    width: 100% !important;
+}
+
+section[data-testid="stSidebar"] .stButton {
+    width: 100% !important;
+    margin-bottom: 6px !important;
+}
+
+section[data-testid="stSidebar"] .stButton > button {
+    width: 100% !important;
+    height: 44px !important;
+    border-radius: 10px !important;
+    background: #6366F1 !important;
+    border: none !important;
+    color: #FFFFFF !important;
+    font-weight: 600 !important;
+    font-size: 0.92rem !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    transition: all 0.2s ease;
+}
+
+section[data-testid="stSidebar"] .stButton > button:hover {
+    background: #4F46E5 !important;
+    box-shadow: 0 4px 12px rgba(99, 102, 241, 0.4) !important;
+}
+
+/* ==========================================================================
+   3. CHAT INPUT & MESSAGE FONT COLOR FIX
+   ========================================================================== */
+/* User and Assistant Chat Message Text Color */
+[data-testid="stChatMessage"] {
+    background-color: #131A26 !important;
+    border: 1px solid #1E293B !important;
+    border-radius: 12px !important;
+    color: #F8FAFC !important;
+}
+
+[data-testid="stChatMessage"] p, 
+[data-testid="stChatMessage"] span,
+[data-testid="stChatMessage"] div {
+    color: #F8FAFC !important;
+}
+
+/* Streamlit Chat Input Box Text Color Fix */
+[data-testid="stChatInput"] textarea {
+    color: #1A1A1A !important; /* Crisp dark text when typing */
+    background-color: #FFFFFF !important;
+    border-radius: 10px !important;
+    font-size: 1rem !important;
+}
+
+[data-testid="stChatInput"] {
+    background-color: transparent !important;
+}
+
+/* ==========================================================================
+   4B. FILE UPLOADER (fixes invisible white-on-white "Upload" text/labels)
+   ========================================================================== */
+[data-testid="stFileUploaderDropzone"] {
+    background-color: #131A26 !important;
+    border: 1px dashed #334155 !important;
+    border-radius: 10px !important;
+}
+
+[data-testid="stFileUploaderDropzone"] * {
+    color: #F8FAFC !important;
+}
+
+[data-testid="stFileUploaderDropzone"] small {
+    color: #94A3B8 !important;
+}
+
+[data-testid="stFileUploaderDropzone"] button {
+    background-color: #6366F1 !important;
+    color: #FFFFFF !important;
+    border: none !important;
+    border-radius: 8px !important;
+}
+
+/* Uploaded file "chip" that appears after selecting a file */
+[data-testid="stFileUploaderFile"] {
+    background-color: #131A26 !important;
+    border: 1px solid #1E293B !important;
+    border-radius: 8px !important;
+    color: #F8FAFC !important;
+}
+
+[data-testid="stFileUploaderFile"] * {
+    color: #F8FAFC !important;
+}
+
+[data-testid="stFileUploaderFileName"] {
+    color: #F8FAFC !important;
+}
+
+/* ==========================================================================
+   5. GENERAL INPUTS, CARDS & FOOTER
+   ========================================================================== */
+
+/* Text areas & text inputs (Resume/ATS/Mock/Coding/Technical Interview pages) */
+.stTextArea textarea,
+.stTextInput input {
+    background-color: #131A26 !important;
+    color: #F8FAFC !important;
+    border: 1px solid #334155 !important;
+    border-radius: 10px !important;
+}
+
+.stTextArea textarea::placeholder,
+.stTextInput input::placeholder {
+    color: #64748B !important;
+}
+
+.stTextArea textarea:focus,
+.stTextInput input:focus {
+    border-color: #6366F1 !important;
+    box-shadow: 0 0 0 1px #6366F1 !important;
+}
+
+/* Selectbox / dropdown widgets (topic/difficulty/role pickers) */
+.stSelectbox [data-baseweb="select"] > div {
+    background-color: #131A26 !important;
+    color: #F8FAFC !important;
+    border: 1px solid #334155 !important;
+    border-radius: 10px !important;
+}
+
+.stSelectbox label,
+.stTextArea label,
+.stTextInput label {
+    color: #E2E8F0 !important;
+}
+
+/* Dropdown menu options list */
+[data-baseweb="popover"] [role="listbox"] {
+    background-color: #131A26 !important;
+}
+
+[data-baseweb="popover"] [role="option"] {
+    color: #F8FAFC !important;
+}
+
+[data-baseweb="popover"] [role="option"]:hover {
+    background-color: #1E293B !important;
+}
+
+.feature-card {
+    background: #131A26;
+    border: 1px solid #1E293B;
+    border-radius: 14px;
+    padding: 20px;
+    margin-bottom: 12px;
+}
+
+.hero-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #FFFFFF;
+}
+
+.gradient-text {
+    background: linear-gradient(135deg, #6366F1 0%, #A855F7 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}

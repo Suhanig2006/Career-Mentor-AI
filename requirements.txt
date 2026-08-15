@@ -1,0 +1,9 @@
+streamlit
+google-genai
+ibm-watsonx-ai
+plotly
+PyPDF
+pandas
+requests
+ibm-watson 
+ibm-cloud-sdk-core
